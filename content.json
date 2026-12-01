@@ -255,19 +255,27 @@
         },
         {
           "src": "screenshots/ministry-rack-a-before.webp",
-          "alt": "42U rack before: tangled patch cables hanging to the floor"
+          "alt": "42U rack before: hundreds of tangled patch cables hanging to the floor"
         },
         {
           "src": "screenshots/ministry-rack-a-after.webp",
-          "alt": "Same 42U rack after: short labelled patch cables, panels and switches in order"
+          "alt": "Same 42U rack after: chassis switch cables dressed to the sides, short labelled patch cords on every panel"
         },
         {
           "src": "screenshots/ministry-rack-b-before.webp",
-          "alt": "Wall-mounted rack before: patch cables spilling out of the cabinet"
+          "alt": "Core rack before: long patch cables covering the switches and panels"
         },
         {
           "src": "screenshots/ministry-rack-b-after.webp",
-          "alt": "Same wall-mounted rack after re-patching"
+          "alt": "Same core rack after: cables bundled to the sides and patch panels re-patched with short labelled cords"
+        },
+        {
+          "src": "screenshots/ministry-server-before.webp",
+          "alt": "Servers and network gear stacked on an open cart with loose cables"
+        },
+        {
+          "src": "screenshots/ministry-server-after.webp",
+          "alt": "Same equipment mounted in a closed 42U rack with tidy cabling (monitor blurred)"
         }
       ],
       "links": [],
@@ -277,6 +285,7 @@
           "items": [
             "Inventoried 148 devices: HP/Aruba and Cisco Catalyst switches, patch panels, fibre panels, PoE and Wi-Fi switches",
             "Re-patched the racks with short, labelled cables and mapped every outlet to its patch-panel and switch port",
+            "Moved servers and network equipment from an open cart into a proper closed 42U rack",
             "Installed 247 new network outlets in the offices, for 871 outlets in total across the 10 rooms",
             "Tested the links and logged the state of every device (good / to monitor / to replace)"
           ]
