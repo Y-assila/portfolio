@@ -63,6 +63,13 @@ window.PORTFOLIO = {
       summary:
         "Advanced L2 support for public-sector sites (ABHS, Prefectures, ONP, DGI, TGR, CNOPS and ministerial sites).",
       areas: [
+        { title: "Government ministry — LAN maintenance contract", points: [
+          "Technician on DATA PROCESS's contract for the full maintenance of a Moroccan ministry's LAN",
+          "Audited and documented 10 network rooms (SRs): 148 devices and 1,560 switch ports inventoried",
+          "Installed 247 new network outlets, bringing the rooms to 871 outlets in total",
+          "Re-patched and labelled racks, and mapped each outlet to its patch-panel and switch port",
+          "Found and reported 5 hardware faults: dead switches, failed PoE line cards, missing PSUs and fans",
+          "Wrote a technical report per room: rack diagram, equipment status, cabling map and before/after photos" ] },
         { title: "Windows Server & enterprise systems", points: [
           "Production troubleshooting of Windows Server environments",
           "Active Directory (users, groups, domain auth, AD-DNS dependencies)",
@@ -79,7 +86,7 @@ window.PORTFOLIO = {
           "LG SOHO / ARIA installation and maintenance",
           "Extensions, call routing, trunk and line troubleshooting" ] }
       ],
-      tags: ["Active Directory", "Exchange", "WSUS", "Aruba", "Hikvision", "LG PABX"]
+      tags: ["Structured cabling", "Active Directory", "Exchange", "WSUS", "Aruba", "Hikvision", "LG PABX"]
     },
     {
       org: "Université Privée de Fès (UPF)",

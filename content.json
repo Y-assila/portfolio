@@ -42,120 +42,258 @@
   },
   "projects": [
     {
-      "id": "ai-sdn-security",
-      "title": "AI-Powered SDN Security",
-      "tagline": "An SDN controller that learns normal traffic and reacts to threats on its own.",
+      "id": "pennywise",
+      "title": "Pennywise",
+      "tagline": "A private personal finance tracker that keeps all your data on your device.",
       "category": "personal",
-      "status": "planned",
+      "status": "completed",
       "date": "2026-11",
       "featured": true,
       "tags": [
-        "Python",
-        "Ryu",
-        "Mininet",
-        "scikit-learn",
-        "OpenFlow"
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "IndexedDB",
+        "PWA",
+        "i18n (EN · FR · AR)"
       ],
-      "summary": "Next-generation network security platform combining Software-Defined Networking with machine learning for intelligent threat detection, adaptive firewall rules and automated incident response.",
+      "summary": "A local-first money app: track spending, plan bills, grow savings and print clear reports, with no bank connection, no account, no server and no tracking. Everything is stored in the browser and works offline.",
       "metrics": [
         {
-          "value": "ML",
-          "label": "Threat detection"
+          "value": "0",
+          "label": "Servers or trackers"
         },
         {
-          "value": "Auto",
-          "label": "Mitigation"
+          "value": "3",
+          "label": "Languages incl. Arabic RTL"
         },
         {
-          "value": "Live",
-          "label": "Analytics"
-        }
-      ],
-      "images": [],
-      "links": [],
-      "details": [
-        {
-          "heading": "Goals",
-          "items": [
-            "Learn a baseline of normal traffic and flag anomalies in real time",
-            "Push adaptive flow rules to the switches without human intervention",
-            "Dashboard for live traffic, alerts and model decisions"
-          ]
-        },
-        {
-          "heading": "Roadmap",
-          "items": [
-            "Collect and label traffic datasets in Mininet",
-            "Train and compare models (Random Forest, Isolation Forest…)",
-            "Integrate the model with the Ryu controller",
-            "Evaluate against DDoS and scanning scenarios"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "supplier-management",
-      "title": "Enterprise Supplier Management",
-      "tagline": "Full-stack Flask app for suppliers, procurement and automated reporting.",
-      "category": "work",
-      "status": "completed",
-      "date": "2025-05",
-      "featured": true,
-      "tags": [
-        "Flask",
-        "SQLite",
-        "Pandas",
-        "ReportLab",
-        "PyInstaller",
-        "Google Apps Script"
-      ],
-      "summary": "A web application built during my internship at UPF to manage suppliers and procurement, with role-based access, automated PDF/Excel reports and data-visualisation dashboards — packaged as a Windows executable.",
-      "metrics": [
-        {
-          "value": "75%",
-          "label": "Process efficiency"
-        },
-        {
-          "value": "20h+",
-          "label": "Saved per week"
-        },
-        {
-          "value": "99%",
-          "label": "Error reduction"
+          "value": "Offline",
+          "label": "Installable app"
         }
       ],
       "images": [
         {
-          "src": "screenshots/management-dashboard.jpg",
-          "alt": "Management dashboard"
+          "src": "screenshots/pennywise-overview.webp",
+          "alt": "Pennywise overview with safe-to-spend card, balances and cash-flow chart"
         },
         {
-          "src": "screenshots/pdf-report.png",
-          "alt": "Generated PDF report"
+          "src": "screenshots/pennywise-transactions.webp",
+          "alt": "Transactions list with filters, tags and upcoming items"
+        },
+        {
+          "src": "screenshots/pennywise-reports.webp",
+          "alt": "Report with summary, key figures and income vs spending chart"
+        },
+        {
+          "src": "screenshots/pennywise-arabic.webp",
+          "alt": "Overview in Arabic with right-to-left layout"
+        },
+        {
+          "src": "screenshots/pennywise-mobile.webp",
+          "alt": "Mobile overview with bottom navigation"
         }
       ],
       "links": [
         {
-          "label": "Technical report",
-          "url": "reports/management-app-report.pdf",
-          "type": "pdf"
+          "label": "Open the app",
+          "url": "https://pennywise.studio",
+          "type": "demo"
+        },
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/Y-assila/pennywise",
+          "type": "github"
         }
       ],
       "details": [
         {
           "heading": "What it does",
           "items": [
-            "Supplier, contract and order management with role-based access control",
-            "One-click PDF (ReportLab) and Excel (Pandas) reports",
-            "Dashboards built with matplotlib and seaborn",
-            "Google Apps Script integration for spreadsheet workflows"
+            "\"Safe to spend today\" sets aside bills still due this month",
+            "Upcoming bills for the next 7 to 90 days, with reminders and recurring costs",
+            "Savings pots ranked by importance, plus goals with deadlines and a weekly target",
+            "Reports with key figures and charts: print, save as PDF or export CSV"
           ]
         },
         {
-          "heading": "Delivery",
+          "heading": "How it's built",
           "items": [
-            "SQLite database — zero-config deployment",
-            "Packaged with PyInstaller for one-click installs on Windows"
+            "Plain HTML, CSS and JavaScript with no build step",
+            "Data stored in IndexedDB and never sent anywhere; no outside fonts or scripts",
+            "Full right-to-left layout for Arabic, with localised dates and numbers",
+            "Automated tests (Node test runner + jsdom) run on every push with GitHub Actions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saff",
+      "title": "SAFF — Digital Queue for Barbershops",
+      "tagline": "Customers scan a QR code, join the queue and track their turn from their phone.",
+      "category": "personal",
+      "status": "in-progress",
+      "date": "2026-11",
+      "featured": true,
+      "tags": [
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostgreSQL",
+        "WhatsApp API",
+        "Playwright"
+      ],
+      "summary": "A queue management platform for barbershops. Customers scan the shop's permanent QR code, join with their name and phone number, get a digital ticket and follow their turn remotely, with WhatsApp notifications. Barbers run the queue from a live dashboard. All features are built and tested; launch is waiting on hosting, Meta approval and legal review.",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Roles: customer, barber, owner"
+        },
+        {
+          "value": "3",
+          "label": "Languages incl. Arabic RTL"
+        },
+        {
+          "value": "E2E",
+          "label": "Playwright + database tests"
+        }
+      ],
+      "images": [
+        {
+          "src": "screenshots/saff-home.webp",
+          "alt": "SAFF home page with a customer's digital ticket"
+        },
+        {
+          "src": "screenshots/saff-barber-dashboard.webp",
+          "alt": "Barber dashboard: customer in service, Call next button and waiting list"
+        },
+        {
+          "src": "screenshots/saff-how-it-works.webp",
+          "alt": "How SAFF works in four steps, from the shop QR code to the chair"
+        },
+        {
+          "src": "screenshots/saff-brand.webp",
+          "alt": "SAFF brand identity: logo in Latin and Arabic, app icons, colours and fonts"
+        }
+      ],
+      "links": [
+        {
+          "label": "Visit the website",
+          "url": "https://joinsaff.app",
+          "type": "demo"
+        },
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/Y-assila/SAFF",
+          "type": "github"
+        }
+      ],
+      "details": [
+        {
+          "heading": "Features",
+          "items": [
+            "QR join page, digital ticket and live position updates",
+            "Barber dashboard to call the next customer, skip or mark no-shows in real time",
+            "WhatsApp Business notifications when a customer's turn is close",
+            "Owner settings, a printable shop QR poster and a team console with two-factor login"
+          ]
+        },
+        {
+          "heading": "Architecture",
+          "items": [
+            "React 19 + Vite + Tailwind front end, hosted on Cloudflare Pages",
+            "Supabase: PostgreSQL with row-level security, Auth, Realtime and Edge Functions",
+            "Queue logic lives in the database with row locks, so two customers never get the same number",
+            "WhatsApp messages go through an outbox, so a failed message never breaks a ticket"
+          ]
+        },
+        {
+          "heading": "Quality",
+          "items": [
+            "Unit, component and pgTAP database tests, plus Playwright end-to-end tests",
+            "Concurrency test that races parallel clients against the queue",
+            "CI, deploy and backup workflows on GitHub Actions; written security review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ministry-lan",
+      "title": "Ministry LAN — Network Room Rebuilds",
+      "tagline": "Audit, re-patching and documentation of 10 network rooms at a Moroccan government ministry.",
+      "category": "work",
+      "status": "completed",
+      "date": "2026-10",
+      "featured": true,
+      "tags": [
+        "Structured cabling",
+        "HP / Aruba",
+        "Cisco Catalyst",
+        "Patch panels",
+        "Fibre",
+        "Documentation"
+      ],
+      "summary": "As DATA PROCESS's technician on a ministry's LAN maintenance contract, I worked through the building's network rooms (SRs) from the basement to the 3rd floor: inventoried every device, re-patched and labelled the racks, installed new outlets, tested the links and handed over a full technical report for each room.",
+      "metrics": [
+        {
+          "value": "10",
+          "label": "Network rooms"
+        },
+        {
+          "value": "247",
+          "label": "New outlets installed"
+        },
+        {
+          "value": "1,560",
+          "label": "Switch ports documented"
+        }
+      ],
+      "images": [
+        {
+          "src": "screenshots/ministry-cover.webp",
+          "alt": "Network rack before and after re-patching"
+        },
+        {
+          "src": "screenshots/ministry-rack-a-before.webp",
+          "alt": "42U rack before: tangled patch cables hanging to the floor"
+        },
+        {
+          "src": "screenshots/ministry-rack-a-after.webp",
+          "alt": "Same 42U rack after: short labelled patch cables, panels and switches in order"
+        },
+        {
+          "src": "screenshots/ministry-rack-b-before.webp",
+          "alt": "Wall-mounted rack before: patch cables spilling out of the cabinet"
+        },
+        {
+          "src": "screenshots/ministry-rack-b-after.webp",
+          "alt": "Same wall-mounted rack after re-patching"
+        }
+      ],
+      "links": [],
+      "details": [
+        {
+          "heading": "What I did",
+          "items": [
+            "Inventoried 148 devices: HP/Aruba and Cisco Catalyst switches, patch panels, fibre panels, PoE and Wi-Fi switches",
+            "Re-patched the racks with short, labelled cables and mapped every outlet to its patch-panel and switch port",
+            "Installed 247 new network outlets in the offices, for 871 outlets in total across the 10 rooms",
+            "Tested the links and logged the state of every device (good / to monitor / to replace)"
+          ]
+        },
+        {
+          "heading": "Faults found and reported",
+          "items": [
+            "Two switches completely down, replacement recommended",
+            "A modular HP chassis with failed line cards, PoE faults and 2 of 4 power supplies dead",
+            "A chassis running on a single power supply, too little for its load",
+            "A switch with a failed fan, overheating risk"
+          ]
+        },
+        {
+          "heading": "Deliverables",
+          "items": [
+            "One technical report per room: rack elevation diagram, equipment status table, full cabling map, office outlet plan and before/after photos"
           ]
         }
       ]
@@ -247,6 +385,73 @@
       ]
     },
     {
+      "id": "supplier-management",
+      "title": "Enterprise Supplier Management",
+      "tagline": "Full-stack Flask app for suppliers, procurement and automated reporting.",
+      "category": "work",
+      "status": "completed",
+      "date": "2025-05",
+      "featured": true,
+      "tags": [
+        "Flask",
+        "SQLite",
+        "Pandas",
+        "ReportLab",
+        "PyInstaller",
+        "Google Apps Script"
+      ],
+      "summary": "A web application built during my internship at UPF to manage suppliers and procurement, with role-based access, automated PDF/Excel reports and data-visualisation dashboards — packaged as a Windows executable.",
+      "metrics": [
+        {
+          "value": "75%",
+          "label": "Process efficiency"
+        },
+        {
+          "value": "20h+",
+          "label": "Saved per week"
+        },
+        {
+          "value": "99%",
+          "label": "Error reduction"
+        }
+      ],
+      "images": [
+        {
+          "src": "screenshots/management-dashboard.jpg",
+          "alt": "Management dashboard"
+        },
+        {
+          "src": "screenshots/pdf-report.png",
+          "alt": "Generated PDF report"
+        }
+      ],
+      "links": [
+        {
+          "label": "Technical report",
+          "url": "reports/management-app-report.pdf",
+          "type": "pdf"
+        }
+      ],
+      "details": [
+        {
+          "heading": "What it does",
+          "items": [
+            "Supplier, contract and order management with role-based access control",
+            "One-click PDF (ReportLab) and Excel (Pandas) reports",
+            "Dashboards built with matplotlib and seaborn",
+            "Google Apps Script integration for spreadsheet workflows"
+          ]
+        },
+        {
+          "heading": "Delivery",
+          "items": [
+            "SQLite database — zero-config deployment",
+            "Packaged with PyInstaller for one-click installs on Windows"
+          ]
+        }
+      ]
+    },
+    {
       "id": "this-portfolio",
       "title": "This Portfolio",
       "tagline": "Data-driven, framework-free site hosted on GitHub Pages.",
@@ -271,6 +476,58 @@
         }
       ],
       "details": []
+    },
+    {
+      "id": "ai-sdn-security",
+      "title": "AI-Powered SDN Security",
+      "tagline": "An SDN controller that learns normal traffic and reacts to threats on its own.",
+      "category": "personal",
+      "status": "planned",
+      "date": "2026-11",
+      "featured": true,
+      "tags": [
+        "Python",
+        "Ryu",
+        "Mininet",
+        "scikit-learn",
+        "OpenFlow"
+      ],
+      "summary": "Next-generation network security platform combining Software-Defined Networking with machine learning for intelligent threat detection, adaptive firewall rules and automated incident response.",
+      "metrics": [
+        {
+          "value": "ML",
+          "label": "Threat detection"
+        },
+        {
+          "value": "Auto",
+          "label": "Mitigation"
+        },
+        {
+          "value": "Live",
+          "label": "Analytics"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "details": [
+        {
+          "heading": "Goals",
+          "items": [
+            "Learn a baseline of normal traffic and flag anomalies in real time",
+            "Push adaptive flow rules to the switches without human intervention",
+            "Dashboard for live traffic, alerts and model decisions"
+          ]
+        },
+        {
+          "heading": "Roadmap",
+          "items": [
+            "Collect and label traffic datasets in Mininet",
+            "Train and compare models (Random Forest, Isolation Forest…)",
+            "Integrate the model with the Ryu controller",
+            "Evaluate against DDoS and scanning scenarios"
+          ]
+        }
+      ]
     }
   ]
 }

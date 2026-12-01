@@ -222,7 +222,17 @@
   /* ---------- Projects ---------- */
   const CAT = { work: "Work", study: "Study", personal: "Personal" };
   const STATUS = { completed: "Completed", "in-progress": "In progress", planned: "Planned" };
-  const projects = [...D.projects].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  // Order: built work before planned ideas, featured before the rest, then newest first.
+  const projects = [...D.projects].sort((a, b) =>
+    (a.status === "planned") - (b.status === "planned") ||
+    !!b.featured - !!a.featured ||
+    String(b.date).localeCompare(String(a.date)));
+  // Icon shown on cards that have no screenshot: "icon" in content.json, else guessed from the tags.
+  const coverIcon = (p) =>
+    ICONS[p.icon] ? p.icon
+      : (p.tags || []).some((t) => /security|sdn|ryu|openflow|firewall/i.test(t)) ? "shield"
+      : (p.tags || []).some((t) => /network|vlan|cisco/i.test(t)) ? "network"
+      : "code";
   let activeFilter = "all", query = "";
 
   const FILTERS = [
@@ -249,7 +259,7 @@
       .map((p) => {
         const cover = p.images && p.images[0]
           ? `<div class="p-cover"><img src="${safeUrl(p.images[0].src)}" alt="${esc(p.images[0].alt)}" loading="lazy">`
-          : `<div class="p-cover no-img"><span>${esc(p.title.split(/\s+/).map((w) => w[0]).slice(0, 3).join("").toUpperCase())}</span>`;
+          : `<div class="p-cover no-img"><span class="p-ph">${icon(coverIcon(p), 56)}</span>`;
         return wrap(`
         <button class="card project-card" data-id="${esc(p.id)}" aria-label="Open ${esc(p.title)}">
           ${cover}<span class="p-status ${esc(p.status)}"><i></i>${esc(STATUS[p.status] || p.status)}</span></div>
