@@ -47,7 +47,7 @@ window.PORTFOLIO = {
     ],
     facts: [
       { label: "Education", value: "OFPPT Technician Certificate — Network & Systems (2025)" },
-      { label: "Certifications", value: "CCNA coursework · Network Security" },
+      { label: "Training", value: "Cisco CCNA 1–3 courses · CompTIA Security+ (in progress)" },
       { label: "Next goal", value: "Engineering / Master's degree + international role" }
     ]
   },
